@@ -1,0 +1,17 @@
+PRE-CAP
+
+This Project is basically a logical regression project. I've created this project which tests my over all python and machine learning skills focusing on model training. Use of streamlit is to be made and I want this project to teach me and help me revise whatever we have studied upto today in data science classes. I will take help of chat gpt. 
+
+Project contents : 
+1.  csv file having the diabetes things 
+2. joblib function to store the machine learning data
+3. streamlit file that connects everything
+4. main file that trains a model 
+
+So this basically is the plan lets get into work 
+
+ON GOING PROJECT 
+lets go step by step
+lets begin by adding csv file provided by our sir to the folder
+now ive created the model which has learnt from the csv file i have included. this was initially done in jupyter but now ill take it to python.
+Now after sending the trained model and scaler to joblib now i start the streamlit now i have no idea how to connect the streamlit so i take help of ai here. 
